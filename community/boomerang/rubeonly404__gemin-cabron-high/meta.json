@@ -1,0 +1,11 @@
+{
+  "author": "rubeonly404",
+  "github": "rubeonly404",
+  "name": "Gemini 4 Carbon（3h）",
+  "description": "基于4步延迟状态重建、因果幻影威胁射线、走路与冲刺混合测地线寻路及36×8轨迹包络推演的回旋镖策略。",
+  "written_by": "ai",
+  "model": "Gemini 4 Carbon (High)",
+  "tool": "Antigravity",
+  "based_on": "",
+  "license": "MIT"
+}
